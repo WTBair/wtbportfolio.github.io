@@ -29,14 +29,16 @@
   <section class="block">
     <h3>Contact me</h3>
     <p>Interested in working together? Fill out some info and I will be in touch shortly. Can’t wait to hear from you!</p>
-    <!-- Replace YOUR_FORM_ID with your Formspree form ID -->
-    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <form action="https://formspree.io/f/mnpdkgng" method="POST" data-ajax>
       <label>Name<input name="name" required autocomplete="name"></label>
       <label>Email<input type="email" name="email" required autocomplete="email"></label>
       <label>Message<textarea name="message" rows="5" required></textarea></label>
       <input type="hidden" name="_subject" value="Portfolio contact form">
       <button type="submit">Send message</button>
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
     </form>
+    <p class="form-status" role="status" hidden>Thanks, your message was sent. I’ll be in touch soon.</p>
+    <p class="form-error" role="alert" hidden>Something went wrong and your message was not sent. Please try again in a moment.</p>
   </section>
 </main>
 <footer class="site-footer"><div class="wrap foot">

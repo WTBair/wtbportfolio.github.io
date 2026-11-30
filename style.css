@@ -47,3 +47,5 @@ dialog.lightbox button[hidden]{display:none}
 .lb-prev,.lb-next{top:50%;transform:translateY(-50%);width:3rem;height:4rem;font-size:2.5rem}
 .lb-prev{left:1rem}
 .lb-next{right:1rem}
+.form-status,.form-error{max-width:560px;margin:1.5rem 0;padding:1rem;background:#fff;border-left:4px solid var(--forest)}
+.form-error{border-left-color:#a33}

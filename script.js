@@ -54,3 +54,26 @@ document.querySelectorAll('.gallery').forEach(g=>{
     g.appendChild(img);
   });
 });
+
+// Sends forms to Formspree without leaving the page, then shows the thank-you message.
+document.querySelectorAll('form[data-ajax]').forEach(form=>{
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const btn=form.querySelector('button');
+    const status=form.nextElementSibling;
+    const error=form.parentNode.querySelector('.form-error');
+    error.hidden=true;
+    btn.disabled=true;
+    try{
+      const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+      if(!r.ok)throw new Error(r.status);
+      form.hidden=true;
+      status.hidden=false;
+      status.tabIndex=-1;
+      status.focus();
+    }catch(err){
+      error.hidden=false;
+      btn.disabled=false;
+    }
+  });
+});

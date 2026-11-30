@@ -73,14 +73,16 @@
     <p><strong>AI Usage:</strong> AI was used to generate all voices in this eLearning package</p>
     <p><strong>View Sample Course:</strong> to see a sample of the course (with all company identifying information scrubbed), please fill out your email, first and last name in the following form.</p>
     <div class="gallery" data-files="Screenshot 2026-02-16 112156.png|Screenshot 2026-02-16 112300.png|Screenshot 2026-02-16 112327.png"></div>
-    <!-- Replace YOUR_FORM_ID with your Formspree form ID. In Formspree, set the redirect after submit to the SCORM Cloud sample link. -->
-    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <form action="https://formspree.io/f/maeogpnv" method="POST" data-ajax>
       <label>First name<input name="first_name" required autocomplete="given-name"></label>
       <label>Last name<input name="last_name" required autocomplete="family-name"></label>
       <label>Email<input type="email" name="email" required autocomplete="email"></label>
       <input type="hidden" name="_subject" value="Sample course request">
       <button type="submit">Request sample course</button>
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
     </form>
+    <p class="form-status" role="status" hidden>Thanks! <a href="https://app.cloud.scorm.com/sc/InvitationConfirmEmail?publicInvitationId=7a558f5c-6139-4fd8-bb55-830117958f4c" target="_blank" rel="noopener">Open the sample course</a>.</p>
+    <p class="form-error" role="alert" hidden>Something went wrong and your message was not sent. Please try again in a moment.</p>
   </section>
   <section class="block">
     <h3>Articulate Rise Courses</h3>
